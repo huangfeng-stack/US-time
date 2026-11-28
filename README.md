@@ -1,2 +1,2 @@
-# US-time
-美国时区时间对比
+# Global-time
+全球时区时间对比
